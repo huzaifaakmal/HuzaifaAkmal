@@ -8,7 +8,7 @@ Welcome to **huzaifaakmal/HuzaifaAkmal**! This ✨ _special_ ✨ repository show
 - 👯 **I’m looking to collaborate on:** Projects that combine IT with innovative ideas.
 - 🤔 **I’m looking for help with:** Bioinformatics and image processing challenges.
 - 💬 **Ask me about:** Data engineering, software development, or any tech challenges.
-- 📫 **How to reach me:** [Your Email](mailto:huzaifaakmal711@gmail.com)
+- 📫 **How to reach me:** [Your Email](mailto:huzaifaakmal.w@gmail.com)
 - 😄 **Pronouns:** He/Him
 - ⚡ **Fun fact:** I love learning about historical sites and local folklore!
 
