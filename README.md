@@ -48,11 +48,6 @@ Welcome to my GitHub! I'm a **KNB Scholar** and final-year **Informatics (AI)** 
 
 ---
 
-## 📊 GitHub Stats
-
-![Huzaifa's GitHub Stats](https://github-readme-stats.vercel.app/api?username=huzaifaakmal&show_icons=true&theme=default)
-
----
 
 ## 🌱 Currently Open To
 
