@@ -6,7 +6,7 @@ Welcome to my GitHub! I'm a **KNB Scholar** and final-year **Informatics (AI)** 
 
 ## 🚀 About Me
 
-- 🔭 **I'm currently working on:** Two first-author papers under review — one at **IEEE JBHI** (Trustworthy XAI for Cardiovascular Disease Prediction under Dataset Shift) and one at **Process Safety and Environmental Protection (Elsevier)** (XAI for Pharmaceutical Bioreactor Safety).
+- 🔭 **I'm currently working on:** Trustworthy XAI for healthcare and safety-critical systems.
 - 🌱 **I'm currently learning:** Advanced XAI methods, fairness-aware ML, calibration techniques, and deploying foundation models for healthcare.
 - 👯 **I'm looking to collaborate on:** Research at the intersection of **Trustworthy AI, Healthcare, and Safety-Critical Systems**.
 - 🤔 **I'm looking for help with:** Real-world clinical validation of XAI models and deployment-centered evaluation.
@@ -41,13 +41,11 @@ Welcome to my GitHub! I'm a **KNB Scholar** and final-year **Informatics (AI)** 
 ## 🏆 Achievements
 
 - 🎓 **KNB Scholar** — Indonesian Government Scholarship
-- 📝 **2× First-Author** papers in top-tier journals (IEEE + Elsevier)
 - 🧠 **OCI 2025 Generative AI Professional** (Oracle Certified)
 - 🤝 **Founder, NEXTOR GLOBAL** — volunteer organization
 - 🌍 **International Youth Conference 9** — Fully Funded Delegate (UCLA)
 
 ---
-
 
 ## 🌱 Currently Open To
 
